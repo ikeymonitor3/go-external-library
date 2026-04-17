@@ -1,0 +1,11 @@
+stages:
+  - test
+
+run-go-program:
+  stage: test
+  image: golang:1.22
+  script:
+    - go mod tidy
+    - go run main.go
+  tags:
+    - docker
